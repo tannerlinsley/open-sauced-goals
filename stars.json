@@ -1,27 +1,27 @@
 [
   {
     "full_name": "TanStack/charts",
-    "stargazers_count": 887,
+    "stargazers_count": 888,
     "open_issues_count": 63,
     "forks_count": 58
   },
   {
     "full_name": "octanejs/octane",
-    "stargazers_count": 1511,
-    "open_issues_count": 20,
-    "forks_count": 80
+    "stargazers_count": 1513,
+    "open_issues_count": 37,
+    "forks_count": 81
   },
   {
     "full_name": "TanStack/workflow",
-    "stargazers_count": 242,
+    "stargazers_count": 243,
     "open_issues_count": 10,
     "forks_count": 14
   },
   {
     "full_name": "Twigpine/openclaude",
-    "stargazers_count": 34720,
-    "open_issues_count": 26,
-    "forks_count": 9130
+    "stargazers_count": 34796,
+    "open_issues_count": 19,
+    "forks_count": 9137
   },
   {
     "full_name": "TanStack/intent",
@@ -32,24 +32,24 @@
   {
     "full_name": "TanStack/cli",
     "stargazers_count": 1306,
-    "open_issues_count": 49,
+    "open_issues_count": 50,
     "forks_count": 189
   },
   {
     "full_name": "durable-streams/durable-streams",
-    "stargazers_count": 1745,
+    "stargazers_count": 1747,
     "open_issues_count": 137,
     "forks_count": 71
   },
   {
     "full_name": "TanStack/ai",
-    "stargazers_count": 3424,
-    "open_issues_count": 105,
-    "forks_count": 440
+    "stargazers_count": 3430,
+    "open_issues_count": 95,
+    "forks_count": 446
   },
   {
     "full_name": "gabrielpetersson/fast-grid",
-    "stargazers_count": 2298,
+    "stargazers_count": 2297,
     "open_issues_count": 7,
     "forks_count": 52
   },
@@ -73,7 +73,7 @@
   },
   {
     "full_name": "TanStack/time",
-    "stargazers_count": 622,
+    "stargazers_count": 621,
     "open_issues_count": 22,
     "forks_count": 6
   },
@@ -85,15 +85,15 @@
   },
   {
     "full_name": "TanStack/router",
-    "stargazers_count": 15513,
-    "open_issues_count": 943,
-    "forks_count": 1978
+    "stargazers_count": 15446,
+    "open_issues_count": 967,
+    "forks_count": 1989
   },
   {
     "full_name": "TanStack/config",
-    "stargazers_count": 407,
+    "stargazers_count": 409,
     "open_issues_count": 11,
-    "forks_count": 41
+    "forks_count": 40
   },
   {
     "full_name": "mathiasbynens/jsesc",
@@ -103,43 +103,43 @@
   },
   {
     "full_name": "klis87/normy",
-    "stargazers_count": 611,
-    "open_issues_count": 12,
-    "forks_count": 14
+    "stargazers_count": 612,
+    "open_issues_count": 15,
+    "forks_count": 15
   },
   {
     "full_name": "avgupta456/github-trends",
-    "stargazers_count": 15908,
+    "stargazers_count": 15905,
     "open_issues_count": 46,
     "forks_count": 117
   },
   {
     "full_name": "oven-sh/bun",
-    "stargazers_count": 97426,
-    "open_issues_count": 4348,
-    "forks_count": 5242
+    "stargazers_count": 97302,
+    "open_issues_count": 4236,
+    "forks_count": 5227
   },
   {
     "full_name": "meilisearch/meilisearch-js",
     "stargazers_count": 873,
-    "open_issues_count": 28,
-    "forks_count": 128
+    "open_issues_count": 30,
+    "forks_count": 127
   },
   {
     "full_name": "nitrojs/nitro",
-    "stargazers_count": 11590,
-    "open_issues_count": 158,
-    "forks_count": 996
+    "stargazers_count": 11527,
+    "open_issues_count": 161,
+    "forks_count": 1001
   },
   {
     "full_name": "benfred/venn.js",
-    "stargazers_count": 1091,
-    "open_issues_count": 45,
+    "stargazers_count": 1090,
+    "open_issues_count": 46,
     "forks_count": 222
   },
   {
     "full_name": "Kanaries/graphic-walker",
-    "stargazers_count": 3514,
+    "stargazers_count": 3515,
     "open_issues_count": 56,
     "forks_count": 203
   },
@@ -147,13 +147,13 @@
     "full_name": "Kanaries/Rath",
     "stargazers_count": 4691,
     "open_issues_count": 67,
-    "forks_count": 379
+    "forks_count": 378
   },
   {
     "full_name": "yoavbls/pretty-ts-errors",
-    "stargazers_count": 14099,
-    "open_issues_count": 33,
-    "forks_count": 115
+    "stargazers_count": 14097,
+    "open_issues_count": 34,
+    "forks_count": 116
   },
   {
     "full_name": "winter-things/winterkit",
@@ -163,7 +163,7 @@
   },
   {
     "full_name": "lucaong/minisearch",
-    "stargazers_count": 6225,
+    "stargazers_count": 6231,
     "open_issues_count": 16,
     "forks_count": 183
   },
@@ -175,8 +175,8 @@
   },
   {
     "full_name": "solidjs/solid-start",
-    "stargazers_count": 5927,
+    "stargazers_count": 5926,
     "open_issues_count": 0,
-    "forks_count": 418
+    "forks_count": 417
   }
 ]
